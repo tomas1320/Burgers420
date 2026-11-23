@@ -50,7 +50,7 @@ h1, h2, h3 { text-wrap: balance; margin: 0; }
   text-transform: uppercase; margin-top: 10px;
 }
 .h2 em { font-style: normal; color: var(--orange); text-shadow: 0 0 22px rgba(255,138,0,.55); }
-.lead { color: var(--muted); max-width: 56ch; margin: 14px 0 0; }
+.lead { color: var(--muted); max-width: 56ch; margin: 14px 0 0; font-size: 19px; font-weight: 700; }
 section { padding-block: clamp(56px, 8vw, 96px); position: relative; }
 
 /* ---------- Header ---------- */
