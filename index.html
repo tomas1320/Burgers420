@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Burgers 420</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Tilt+Neon&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style/loader.css">
+<link rel="stylesheet" href="style/estilos.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body class="is-loading">
+<div class="loader" id="loader" role="status" aria-label="Cargando Burgers 420">
+  <div class="loader-inner">
+    <div class="loader-name">Burgers <span>420</span></div>
+    <div class="loader-track" role="progressbar" aria-label="Carga de la página" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="loader-bar" id="loader-bar"></div></div>
+    <span class="loader-label">Cargando</span>
+  </div>
+</div>
+<script src="código/loader.js"></script>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="#inicio" aria-label="Burgers 420, inicio">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 8h36a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H20l-9 8v-8H6a4 4 0 0 1-4-4V12a4 4 0 0 1 4-4z" fill="#ff8a00"/><path d="M12 20a12 7 0 0 1 24 0z" fill="#140a00"/><rect x="12" y="22" width="24" height="3" rx="1.5" fill="#a23bff"/><path d="M12 27h24a0 0 0 0 1 0 0 5 5 0 0 1-5 5H17a5 5 0 0 1-5-5z" fill="#140a00"/></svg>
+      <span><b>Burgers <span>420</span></b><small>No tenemos límites</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#inicio" class="on">Inicio</a>
+      <a href="#menu">Menú</a>
+      <a href="#lugar">El lugar</a>
+      <a href="#resenas">Reseñas</a>
+      <a href="#info">Dónde</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio" style="padding-bottom:0">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow" data-hero>Hamburguesería · Barra · Neón</div>
+      <h1 data-hero>Burgers <span class="n420" id="n420">420</span></h1>
+      <p class="smash" data-hero>Smash Burger</p>
+      <div class="cta-row" data-hero>
+        <a class="btn" href="#pedido">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.8 2.1 1.2 1 2.2 1.4 2.5 1.5.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.3z"/></svg>
+          Pedir por WhatsApp
+        </a>
+        <a class="btn ghost" href="#menu">Ver el menú</a>
+      </div>
+      <div class="hero-meta" data-hero><span>Retiro en el local</span><span>Delivery</span><span>Barra de tragos</span></div>
+    </div>
+    <div class="hero-pic" data-hero-pic>
+      <img src="img/burger.png" alt="Hamburguesa de pollo crujiente con huevo y lechuga, con canasta de papas" width="994" height="657">
+      <div class="hero-tag">Crispy Chicken</div>
+    </div>
+  </div>
+
+  <div class="strip" aria-label="Lo que encontrás en Burgers 420">
+    <a class="pnl" href="#menu"><img src="img/burger.png" alt="Hamburguesa crujiente" style="object-position:30% 50%"><div class="cap"><b>Burgers</b><small>Hechas al momento</small></div></a>
+    <a class="pnl" href="#menu"><img src="img/bar.png" alt="Copas de espumante en la barra" style="object-position:40% 55%"><div class="cap"><b>Espumante</b><small>Copas bien frías</small></div></a>
+    <a class="pnl" href="#lugar"><img src="img/fachada.png" alt="Fachada de noche con cartel de neón" style="object-position:50% 45%"><div class="cap"><b>El local</b><small>Neón y buena onda</small></div></a>
+    <a class="pnl" href="#lugar"><img src="img/fachada2.png" alt="Mesas del local iluminadas de noche" style="object-position:50% 55%"><div class="cap"><b>Las mesas</b><small>Para ir en banda</small></div></a>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div id="tick"></div></div>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="eyebrow">La carta</div>
+    <h2 class="h2">Elegí tu <em>antojo</em></h2>
+    <p class="lead">Tocá “Agregar” y mirá cómo se arma tu pedido a la derecha. Los precios son de ejemplo y se editan en un minuto.</p>
+    <div class="menu-grid">
+      <div id="carta"></div>
+
+      <aside class="order" id="pedido" aria-label="Tu pedido">
+        <h3>Tu <span>pedido</span></h3>
+        <ul class="lines" id="lines"></ul>
+        <p class="empty" id="empty">Todavía no agregaste nada. Elegí algo de la carta.</p>
+        <div class="total"><span>Total</span><strong id="total">$0</strong></div>
+        <div class="fields">
+          <label for="nombre">Tu nombre
+            <input type="text" id="nombre" autocomplete="given-name" placeholder="Ej: Lucía">
+          </label>
+          <div class="mode" role="radiogroup" aria-label="Modalidad">
+            <label><input type="radio" name="modo" id="m-retiro" value="Retiro en el local" checked><span>Retiro</span></label>
+            <label><input type="radio" name="modo" id="m-delivery" value="Delivery"><span>Delivery</span></label>
+          </div>
+          <label for="dir" id="dirwrap" hidden>Dirección de entrega
+            <input type="text" id="dir" autocomplete="street-address" placeholder="Calle, número, barrio">
+          </label>
+          <label for="notas">Aclaraciones
+            <textarea id="notas" placeholder="Sin cebolla, punto de la carne, etc."></textarea>
+          </label>
+        </div>
+        <a class="btn" id="send" href="#pedido" aria-disabled="true" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.8 2.1 1.2 1 2.2 1.4 2.5 1.5.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.3z"/></svg>
+          Enviar por WhatsApp
+        </a>
+        <p class="fine">Se abre WhatsApp con tu pedido listo para mandar.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="lugar" id="lugar">
+  <div class="wrap">
+    <div class="eyebrow">El lugar</div>
+    <h2 class="h2">Luces de <em>neón</em>, barra y mesas</h2>
+    <p class="lead">Un local para comer rápido o quedarte la noche entera: barra con espumante, buena música y mesas para compartir.</p>
+    <div class="gal">
+      <figure><img src="img/bar.png" alt="Barra de madera con copas de espumante y hamburguesas" loading="lazy"><figcaption>La barra</figcaption></figure>
+      <figure><img src="img/fachada.png" alt="Frente del local con el cartel de neón de Burgers 420" loading="lazy"><figcaption>El frente</figcaption></figure>
+      <figure><img src="img/fachada2.png" alt="Entrada del local con carteles de neón y gente en las mesas" loading="lazy"><figcaption>Las mesas</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="res" id="resenas">
+  <div class="wrap">
+    <div class="res-head">
+      <div>
+        <div class="eyebrow">Reseñas</div>
+        <h2 class="h2">Lo que dicen <em>en Maps</em></h2>
+      </div>
+      <div class="rate"><strong>4,8</strong><div><div class="stars" aria-label="4,8 de 5">★★★★★</div><small style="color:var(--muted)">Dato de ejemplo</small></div></div>
+    </div>
+    <div class="cards" id="cards"></div>
+    <div class="cta-row">
+      <a class="btn ghost" id="maps-rev" href="#" target="_blank" rel="noopener">Ver todas las reseñas en Google Maps</a>
+    </div>
+  </div>
+</section>
+
+<section id="info">
+  <div class="wrap">
+    <div class="eyebrow">Dónde estamos</div>
+    <h2 class="h2">Pasá por <em>Burgers 420</em></h2>
+    <div class="info-grid">
+      <dl class="facts">
+        <div class="fact"><dt>Dirección</dt><dd id="i-dir"></dd></div>
+        <div class="fact"><dt>Horarios</dt><dd><div class="hours" id="i-hours"></div></dd></div>
+        <div class="fact"><dt>WhatsApp</dt><dd id="i-wa"></dd></div>
+        <div class="fact"><dt>Pagos</dt><dd>Efectivo, transferencia y tarjetas<small>Confirmamos el medio de pago por WhatsApp.</small></dd></div>
+      </dl>
+      <div class="map">
+        <div>
+          <svg class="pin" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.500a2.500 2.500 0 0 1 0 5z"/></svg>
+          <h3>Encontranos en Google Maps</h3>
+          <p>Abrí el mapa para ver cómo llegar, fotos y horarios actualizados.</p>
+          <a class="btn" id="maps-open" href="#" target="_blank" rel="noopener">Abrir en Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div><b>Burgers <span>420</span></b><br>¡No tenemos límites!</div>
+    <div>© 2026 Burgers 420. Todos los derechos reservados.</div>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="#pedido" aria-label="Ir a tu pedido">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.8 2.1 1.2 1 2.2 1.4 2.5 1.5.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.3z"/></svg>
+  Pedir <em id="fab-n" hidden>0</em>
+</a>
+
+<script src="código/main.js"></script>
+</body>
+</html>
