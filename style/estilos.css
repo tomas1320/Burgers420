@@ -112,11 +112,34 @@ section { padding-block: clamp(56px, 8vw, 96px); position: relative; }
 .hero p.smash { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: clamp(22px, 3.6vw, 42px); line-height: 1; letter-spacing: .02em; max-width: none; margin: 18px 0 0; color: var(--violet); text-shadow: 0 0 10px rgba(162,59,255,.9), 0 0 28px rgba(162,59,255,.7), 0 0 56px rgba(162,59,255,.5); }
 .hero-meta { display: flex; flex-wrap: wrap; gap: 8px 26px; margin-top: 30px; font-family: var(--cond); text-transform: uppercase; letter-spacing: .14em; font-size: 14px; color: var(--muted); }
 .hero-meta span::before { content: ""; display: inline-block; width: 8px; height: 8px; background: var(--orange); margin-right: 10px; }
-.hero-pic { position: relative; min-width: 0; }
-.hero-pic::before { content: ""; position: absolute; inset: -14px 14px 14px -14px; border: 2px solid var(--violet); box-shadow: 0 0 30px rgba(162,59,255,.5), inset 0 0 30px rgba(162,59,255,.25); }
-.hero-pic img { position: relative; width: 100%; aspect-ratio: 4/3.3; object-fit: cover; border: 2px solid var(--orange); box-shadow: 0 20px 60px rgba(0,0,0,.6); }
-.hero-tag { position: absolute; right: -6px; bottom: 22px; background: var(--violet); color: #fff; font-family: var(--cond); font-weight: 700; text-transform: uppercase; letter-spacing: .1em; padding: 8px 16px; font-size: 16px; box-shadow: 0 0 26px rgba(162,59,255,.7); }
-@media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; } .hero-pic { margin: 8px 14px 0 14px; } .hero-tag { right: -4px; } }
+/* Logo grande del inicio, que se apaga y se prende como un cartel de neón.
+   Prendido y apagado usan la misma lista de filtros (solo cambian los valores). */
+.hero-pic { position: relative; min-width: 0; display: grid; place-items: center; padding-block: 10px; }
+.neon-logo {
+  --on: brightness(1.06) saturate(1.1) drop-shadow(0 0 3px #fff6cf) drop-shadow(0 0 14px #ffd84a) drop-shadow(0 0 34px rgba(255,190,0,.95)) drop-shadow(0 12px 20px rgba(40,12,0,.6));
+  --off: brightness(.32) saturate(.35) drop-shadow(0 0 3px transparent) drop-shadow(0 0 14px transparent) drop-shadow(0 0 34px transparent) drop-shadow(0 12px 20px rgba(40,12,0,.6));
+  width: min(100%, 420px); height: auto;
+  filter: var(--on);
+  animation: neon-flicker 7s steps(1, end) infinite; /* cambios secos, como un neón real */
+}
+@keyframes neon-flicker {
+  0%   { filter: var(--on); }
+  18%  { filter: var(--off); }   /* parpadeo */
+  19%  { filter: var(--on); }
+  21%  { filter: var(--off); }
+  22%  { filter: var(--on); }
+  50%  { filter: var(--off); }   /* parpadeo corto */
+  51%  { filter: var(--on); }
+  68%  { filter: var(--off); }   /* apagón largo */
+  80%  { filter: var(--on); }
+  81%  { filter: var(--off); }   /* vuelve con un par de chispazos */
+  82%  { filter: var(--on); }
+  83%  { filter: var(--off); }
+  85%  { filter: var(--on); }
+  100% { filter: var(--on); }
+}
+@media (prefers-reduced-motion: reduce) { .neon-logo { animation: none; } }
+@media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; } .neon-logo { width: min(78%, 340px); } }
 
 /* tira de 4 paneles, como la plantilla */
 .strip { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 3px solid var(--orange); }
@@ -357,8 +380,6 @@ textarea { resize: vertical; min-height: 64px; }
   background-blend-mode: soft-light, normal, normal, normal, normal;
 }
 
-/* Marco de la foto del inicio: de violeta a marrón muy oscuro */
-.hero-pic::before { border-color: #2a1406; box-shadow: 0 0 30px rgba(42,20,6,.5), inset 0 0 30px rgba(42,20,6,.25); }
 
 /* Títulos de categorías de la carta (Hamburguesas, Papas y extras, Bebidas) */
 .cat { font-size: clamp(26px, 3.6vw, 32px); }

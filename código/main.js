@@ -269,7 +269,7 @@ if (window.gsap && !calm) {
   gsap.from("[data-hero]", { y: 34, opacity: 0, duration: .8, stagger: .12, ease: "power3.out" });
   gsap.from("[data-hero-pic]", { x: 60, opacity: 0, duration: 1, ease: "power3.out", delay: .2 });
   gsap.from(".pnl", { y: 60, opacity: 0, duration: .8, stagger: .12, ease: "power3.out", delay: .5 });
-  gsap.to("[data-hero-pic] img", { yPercent: -6, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true } });
+  gsap.to("[data-hero-pic] img", { yPercent: -8, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true } });
   /* parpadeo de neón en el 420 */
   const fl = gsap.timeline({ repeat: -1, repeatDelay: 3.5 });
   fl.to("#n420", { opacity: .35, duration: .05 }).to("#n420", { opacity: 1, duration: .05 })
