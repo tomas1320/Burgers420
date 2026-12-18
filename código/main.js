@@ -145,6 +145,9 @@ function showCat(idx, animate = true) {
   if (animate && window.gsap && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     gsap.from("#carta .dish, #carta .cat-empty", { y: 24, opacity: 0, duration: .45, stagger: .05, ease: "power2.out", clearProps: "all" });
   }
+  /* la carta cambia de alto: las animaciones de las secciones de abajo (reseñas, dónde)
+     tienen que recalcular en qué punto del scroll aparecen, si no quedan invisibles */
+  if (window.ScrollTrigger) ScrollTrigger.refresh();
 }
 
 /* botón desplegable de categorías */
