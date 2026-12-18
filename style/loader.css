@@ -3,8 +3,9 @@ body.is-loading{overflow:hidden}.loader{position:fixed;inset:0;z-index:9999;disp
 .loader::before,.loader::after{content:"";position:absolute;width:min(42vw,320px);height:min(42vw,320px);border:1px solid rgba(162,59,255,.25);transform:rotate(45deg);box-shadow:0 0 34px rgba(162,59,255,.16),inset 0 0 34px rgba(162,59,255,.1)}
 .loader::after{width:min(31vw,230px);height:min(31vw,230px);border-color:rgba(162,59,255,.45);box-shadow:0 0 26px rgba(162,59,255,.25),inset 0 0 24px rgba(162,59,255,.14)}
 .loader-inner{position:relative;z-index:1;width:min(280px,70vw);text-align:center}
-.loader-name{font:400 20px Bungee,Impact,sans-serif;letter-spacing:.04em;text-shadow:0 0 16px rgba(162,59,255,.8)}
-.loader-name span{color:#a23bff}
+.loader-logo{display:block;width:min(170px,46vw);height:auto;margin:0 auto 10px;filter:drop-shadow(0 0 18px rgba(255,138,0,.45)) drop-shadow(0 6px 14px rgba(0,0,0,.6));animation:loader-pulse 1.6s ease-in-out infinite}
+@keyframes loader-pulse{50%{transform:scale(1.05);filter:drop-shadow(0 0 30px rgba(255,138,0,.7)) drop-shadow(0 6px 14px rgba(0,0,0,.6))}}
+@media(prefers-reduced-motion:reduce){.loader-logo{animation:none}}
 .loader-track{height:5px;margin-top:22px;overflow:hidden;border:1px solid #5a1fa0;background:#17121e;box-shadow:0 0 16px rgba(162,59,255,.35)}
 .loader-bar{width:0;height:100%;background:#a23bff;box-shadow:0 0 14px #a23bff;transition:width .18s ease}
 .loader-label{display:block;margin-top:11px;color:#b9a7cb;font:600 12px Barlow Condensed,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase}
