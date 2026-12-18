@@ -82,8 +82,7 @@ const MENU = [
     { id: "e-bacon-jamon", n: "Bacon/Jamón", d: "Extra en el combo o en pote (especificar al pedir).", p: 2500, img: "img/menu/bacon.webp" },
     { id: "e-sin-culpa", n: "Combo Sin Culpa", d: "Pote de chips de bacon, pote de cheddar y un par de guantes de nitrilo negros (opción veggie).", p: 4000, img: "img/menu/combo-sin-culpa.webp" },
     { id: "e-extra-papas", n: "Extra Papas", d: "Bolsita individual de papas.", p: 5000, img: "img/menu/papas-extra-bolsita.webp" },
-    { id: "e-toppings", n: "Toppings", d: "Berenjenas asadas, chips de remolacha, nueces, verduras grilladas.", p: 2500, img: "img/menu/topings.webp" },
-    { id: "e-aderezo", n: "Pote Aderezo", d: "Mayo, ketchup, salsa golf, salsa de la casa, salsa picante, barbacoa (especificar al pedir).", p: 1000 }
+    { id: "e-toppings", n: "Toppings", d: "Berenjenas asadas, chips de remolacha, nueces, verduras grilladas.", p: 2500, img: "img/menu/topings.webp" }
   ]}
 ];
 const REVIEWS = [
