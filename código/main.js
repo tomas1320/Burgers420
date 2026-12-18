@@ -46,7 +46,15 @@ const MENU = [
     { id: "p-diablas", n: "Papas Diablas", d: "Salsa picante casera, bacon, verdeo (caja).", p: 12000, img: "img/menu/papas-diablas.webp" },
     { id: "p-gramajo", n: "Papas Gramajo", d: "Papas, carne, huevo, salchichas asadas, mayo, provenzal (caja).", p: 14000, img: "img/menu/papas-gramajo.webp" }
   ]},
-  { cat: "Sandwiches", items: [] },
+  { cat: "Sandwiches", pre: "Sándwich", items: [
+    { id: "s-criollo", n: "Criollo", d: "Salsa de la casa, tomate, lechuga, carne desmechada, salsa criolla.", p: 17000, img: "img/menu/sandwich-criollo.webp" },
+    { id: "s-crunch", n: "Crunch", d: "Mayo casera, tomate, lechuga, carne desmechada, cebolla morada.", p: 17000, img: "img/menu/sandwich-crunch.webp" },
+    { id: "s-americano", n: "Americano", d: "Barbacoa, smash de cebolla, carne desmechada, cheddar, bacon.", p: 18000, img: "img/menu/sandwich-americano.webp" },
+    { id: "s-fakelomo", n: "Fakelomo", d: "Mayo casera, tomate, lechuga, carne desmechada, jamón, queso, huevo frito.", p: 18000, img: "img/menu/fakelomo.webp" },
+    { id: "s-rikifort", n: "Rikifort", d: "Mayo casera, tomate, lechuga, carne desmechada, queso blanco, roquefort, nueces.", p: 19000, img: "img/menu/rikifort.webp" },
+    { id: "s-milanesa", n: "Sandwich de Milanesa", d: "Mayo casera, tomate, lechuga, milanesa de carne, jamón, queso, huevo frito.", p: 18000, img: "img/menu/sandwich-milanesa.webp" },
+    { id: "s-suprema", n: "Sandwich de Suprema", d: "Mayo casera, tomate, lechuga, milanesa de pollo, jamón, queso, huevo frito.", p: 17000, img: "img/menu/sandwich-suprema.webp" }
+  ]},
   { cat: "Lomitos", items: [] },
   { cat: "Rebozados y Picadas", items: [] },
   { cat: "Crocantes de pollo", items: [] },
@@ -70,11 +78,19 @@ const qty = {};
 const carta = $("#carta");
 let curCat = 0;
 
+/* texto alternativo de la foto: "Hamburguesa Bajonera", "Sándwich Criollo", "Papas Gramajo"… */
+const plain = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+function altFor(i) {
+  const c = MENU[curCat];
+  const pre = c.pre || (/^Hamburguesas/.test(c.cat) ? "Hamburguesa" : "");
+  return pre && !plain(i.n).startsWith(plain(pre)) ? `${pre} ${i.n}` : i.n;
+}
+
 function dishHTML(i) {
   const q = qty[i.id] || 0;
   return `
     <article class="dish${q ? " in" : ""}${i.star ? " star" : ""}" data-id="${i.id}">
-      ${i.img ? `<div class="dish-pic"><img src="${i.img}" alt="${/^Hamburguesas/.test(MENU[curCat].cat) ? "Hamburguesa " : ""}${i.n}" width="1000" height="667" loading="lazy" decoding="async">${i.star ? `<span class="dish-badge">La de la casa</span>` : ""}</div>` : ""}
+      ${i.img ? `<div class="dish-pic"><img src="${i.img}" alt="${altFor(i)}" width="1000" height="667" loading="lazy" decoding="async">${i.star ? `<span class="dish-badge">La de la casa</span>` : ""}</div>` : ""}
       <div class="dish-body">
         <div class="dish-top"><h3>${i.n}</h3><div class="price">${money(i.p)}</div></div>
         <p>${i.d}</p>
