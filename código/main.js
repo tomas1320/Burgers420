@@ -69,12 +69,12 @@ const MENU = [
     { id: "r-nuggets", n: "Nuggets de Pollo", d: "6 nuggets de pollo + 1 aderezo a elección.", p: 6500, img: "img/menu/nuggets.webp" },
     { id: "r-patitas", n: "Patitas de Pollo", d: "6 patitas de pollo + 1 aderezo a elección.", p: 6500, img: "img/menu/patitas-de-pollo.webp" },
     { id: "r-aros", n: "Aros de Cebolla", d: "8 aros de cebolla + 1 aderezo a elección.", p: 7000, img: "img/menu/aros-de-cebolla.webp" },
+    { id: "r-crocante", n: "Crocante de Pollo", d: "6 crocantes de pollo + 1 aderezo a elección.", p: 7000, img: "img/menu/crocantes-de-pollo.webp" },
     { id: "r-albondigas", n: "Mini Albóndigas", d: "6 mini albóndigas + 1 aderezo a elección.", p: 6000, img: "img/menu/mini-albondigas.webp" },
     { id: "r-bocaditos", n: "Bocaditos de Queso", d: "6 bocaditos de queso + 1 aderezo a elección.", p: 7000, img: "img/menu/bocaditos-de-queso.webp" },
     { id: "r-picada-jonba", n: "Picada Jonba", d: "4 mini albóndigas + 4 nuggets de pollo + 4 patitas de pollo + 4 crocantes de pollo + papas fritas + 3 aderezos.", p: 20000, img: "img/menu/picada-jomba.webp" },
     { id: "r-picada-420", n: "Picada 420", d: "6 mini albóndigas + 6 nuggets de pollo + 6 patitas de pollo + 6 bocaditos de mozzarella + salchichas asadas + 1 mila picada de pollo o carne + papas fritas + 4 potes de aderezo.", p: 35000, img: "img/menu/picada-420.webp", star: true }
   ]},
-  { cat: "Crocantes de pollo", items: [] },
   { cat: "Extras", items: [] }
 ];
 const REVIEWS = [
