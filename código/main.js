@@ -6,25 +6,33 @@ const CONFIG = {
   mapsUrl: "https://www.google.com/maps/place/Burgers+420/@-30.7266699,-64.8063739,18z/data=!4m12!1m2!2m1!1sRestaurantes!3m8!1s0x942dc3003b74c14f:0x7c36a488a8f0c684!8m2!3d-30.7266699!4d-64.8041208!9m1!1b1!15sCgxSZXN0YXVyYW50ZXNaDiIMcmVzdGF1cmFudGVzkgEUaGFtYnVyZ2VyX3Jlc3RhdXJhbnSaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMjVTY0ZKc1FuVmxSWGhhVGxjeFdWUkdiR2hOTURGS1pGaG9iMUV3UlJBQuABAPoBBAgfECQ!16s%2Fg%2F11yk5y5fsm?entry=ttu&g_ep=EgoyMDI2MTEwOC4wIKXMDSoASAFQAw%3D%3D",
   horarios: [["Lunes a jueves", "19:00 – 00:00"], ["Viernes y sábado", "19:00 – 02:00"], ["Domingo", "19:00 – 00:00"]]
 };
+/* Cada categoría aparece en el botón desplegable de la carta.
+   Para cargar productos en una categoría vacía, agregá objetos a su lista "items"
+   con: id (único), n (nombre), d (descripción), p (precio) y, si tiene, img (foto). */
 const MENU = [
   { cat: "Hamburguesas", items: [
-    { id: "b1", n: "Clásica 420", d: "Doble carne, cheddar, lechuga, tomate y salsa de la casa en pan de brioche.", p: 9500 },
-    { id: "b2", n: "Crispy Chicken", d: "Pollo crujiente, huevo, queso, lechuga y tomate.", p: 10200 },
-    { id: "b3", n: "Bacon Lovers", d: "Carne smash, panceta crocante, cheddar y barbacoa.", p: 11000 },
-    { id: "b4", n: "Fuego 420", d: "Carne, jalapeños, pepper jack y salsa picante.", p: 10500 },
-    { id: "b5", n: "Veggie 420", d: "Medallón de garbanzos, rúcula, tomate y mayo de ajo.", p: 9800 }
+    { id: "h-bajonera", n: "Bajonera", d: "Salsa de la casa, cebolla caramelizada, medallón, doble cheddar.", p: 14000, img: "img/menu/bajonera.webp" },
+    { id: "h-clasica", n: "Clásica", d: "Mayo, tomate, lechuga, medallón, doble cheddar, huevo frito, cebolla morada.", p: 15000, img: "img/menu/clasica.webp" },
+    { id: "h-doble-b", n: "Doble B", d: "Ketchup, mostaza, doble medallón, cuádruple cheddar, bacon, cebolla morada.", p: 17500, img: "img/menu/doble-b.webp" },
+    { id: "h-boom-chesse", n: "Boom Chesse", d: "Salsa de la casa, doble medallón, doble cheddar, bacon, queso blanco, cebolla crispy, barbacoa.", p: 17500, img: "img/menu/boom-chesse.webp" },
+    { id: "h-fitness", n: "Fitness", d: "Salsa golf, doble medallón, cuádruple cheddar, salchichas asadas, mayo, huevo frito.", p: 18000, img: "img/menu/fitness.webp" },
+    { id: "h-big-mama", n: "Big Mama", d: "Barbacoa, pepinillos, doble medallón, cuádruple cheddar, jamón, bacon, tomate, lechuga.", p: 18500, img: "img/menu/big-mama.webp" },
+    { id: "h-red-hot", n: "Red Hot", d: "Salsa picante, lechuga, doble medallón, cuádruple cheddar, smash de cebolla, bacon.", p: 18000, img: "img/menu/red-hot.webp" },
+    { id: "h-tokeroque", n: "Al Tokeroque", d: "Mayo casera, lechuga, tomate, doble medallón, queso blanco, queso roquefort, nueces.", p: 18500, img: "img/menu/toque-roque.webp" },
+    { id: "h-napoles", n: "Nápoles", d: "Mayo casera, triple medallón, cuádruple cheddar, queso blanco, jamón, morrones, tomates.", p: 19500, img: "img/menu/napoles.webp" },
+    { id: "h-420", n: "420", d: "Salsa de la casa, pepinillos, doble medallón, cuádruple cheddar, doble bacon, carne desmechada, salsa criolla.", p: 21000, img: "img/menu/420.webp", star: true },
+    { id: "h-triple-chesse", n: "Triple Chesse", d: "Mayo casera, triple medallón, séxtuple cheddar, triple bacon.", p: 20500, img: "img/menu/triple-chesse.webp" },
+    { id: "h-la-patrona", n: "La Patrona", d: "Mayochimi, doble medallón, doble provoleta, bacon.", p: 17500, img: "img/menu/la-patrona.webp" },
+    { id: "h-compaalta", n: "Compaalta", d: "Alioli, tomate, lechuga, medallón, doble cheddar, guacamole.", p: 15500, img: "img/menu/compaalta.webp" },
+    { id: "h-bbq-onion", n: "BBQ Onion", d: "Barbacoa, medallón, queso blanco, bacon, aros de cebolla.", p: 15500, img: "img/menu/bbq-onion.webp" }
   ]},
-  { cat: "Papas y extras", items: [
-    { id: "p1", n: "Papas rústicas", d: "Bastones dorados con sal y especias.", p: 4500 },
-    { id: "p2", n: "Papas con cheddar y panceta", d: "Gratinadas con cheddar y panceta.", p: 6500 },
-    { id: "p3", n: "Aros de cebolla", d: "Rebozados y crocantes.", p: 5000 }
-  ]},
-  { cat: "Bebidas", items: [
-    { id: "d1", n: "Gaseosa 500 ml", d: "Línea a elección.", p: 2500 },
-    { id: "d2", n: "Cerveza artesanal", d: "Pinta bien fría.", p: 4500 },
-    { id: "d3", n: "Copa de espumante", d: "Brut, servida helada.", p: 4000 },
-    { id: "d4", n: "Trago de la casa", d: "Consultá el del día.", p: 6000 }
-  ]}
+  { cat: "Hamburguesas Vegetarianas", items: [] },
+  { cat: "Papas Fritas", items: [] },
+  { cat: "Sandwiches", items: [] },
+  { cat: "Lomitos", items: [] },
+  { cat: "Rebozados y Picadas", items: [] },
+  { cat: "Crocantes de pollo", items: [] },
+  { cat: "Extras", items: [] }
 ];
 const REVIEWS = [
   { t: "Reemplazá este texto por una reseña real copiada de Google Maps.", a: "Nombre del cliente" },
@@ -42,33 +50,97 @@ const qty = {};
 
 /* ====== CARTA ====== */
 const carta = $("#carta");
-carta.innerHTML = MENU.map(c => `
-  <h3 class="cat">${c.cat}</h3>
-  ${c.items.map(i => `
-    <div class="item" data-id="${i.id}">
-      <div><h3>${i.n}</h3><p>${i.d}</p></div>
-      <div class="price">${money(i.p)}</div>
-      <div class="ctl">
-        <button class="add" type="button" aria-label="Agregar ${i.n}">Agregar</button>
-        <div class="step" hidden>
-          <button type="button" data-d="-1" aria-label="Quitar uno">−</button>
-          <output aria-live="polite">0</output>
-          <button type="button" data-d="1" aria-label="Sumar uno">+</button>
+let curCat = 0;
+
+function dishHTML(i) {
+  const q = qty[i.id] || 0;
+  return `
+    <article class="dish${q ? " in" : ""}${i.star ? " star" : ""}" data-id="${i.id}">
+      ${i.img ? `<div class="dish-pic"><img src="${i.img}" alt="Hamburguesa ${i.n}" width="1000" height="667" loading="lazy" decoding="async">${i.star ? `<span class="dish-badge">La de la casa</span>` : ""}</div>` : ""}
+      <div class="dish-body">
+        <div class="dish-top"><h3>${i.n}</h3><div class="price">${money(i.p)}</div></div>
+        <p>${i.d}</p>
+        <div class="ctl">
+          <button class="add" type="button" aria-label="Agregar ${i.n}"${q ? " hidden" : ""}>Agregar</button>
+          <div class="step"${q ? "" : " hidden"}>
+            <button type="button" data-d="-1" aria-label="Quitar una ${i.n}">−</button>
+            <output aria-live="polite">${q}</output>
+            <button type="button" data-d="1" aria-label="Sumar una ${i.n}">+</button>
+          </div>
         </div>
       </div>
-    </div>`).join("")}
-`).join("");
+    </article>`;
+}
+
+function showCat(idx, animate = true) {
+  curCat = idx;
+  const c = MENU[idx];
+  $("#catpick-cur").textContent = c.cat;
+  carta.innerHTML = `
+    <h3 class="cat">${c.cat}<small>${c.items.length ? c.items.length + (c.items.length === 1 ? " opción" : " opciones") : ""}</small></h3>
+    ${c.items.length
+      ? `<div class="dishes">${c.items.map(dishHTML).join("")}</div>`
+      : `<div class="cat-empty"><b>Muy pronto</b><span>Estamos cargando esta parte de la carta. Mientras tanto, consultá por WhatsApp.</span></div>`}`;
+  catList.querySelectorAll("[role=option]").forEach((o, k) => o.setAttribute("aria-selected", k === idx ? "true" : "false"));
+  if (animate && window.gsap && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    gsap.from("#carta .dish, #carta .cat-empty", { y: 24, opacity: 0, duration: .45, stagger: .05, ease: "power2.out", clearProps: "all" });
+  }
+}
+
+/* botón desplegable de categorías */
+const catBtn = $("#catpick-btn"), catList = $("#catpick-list");
+catList.innerHTML = MENU.map((c, k) => `<li role="option" id="cat-opt-${k}" data-k="${k}" aria-selected="false">${c.cat}</li>`).join("");
+const opts = [...catList.querySelectorAll("[role=option]")];
+let focusIdx = 0;
+function focusOpt(k) {
+  focusIdx = (k + opts.length) % opts.length;
+  opts.forEach((o, n) => o.classList.toggle("focus", n === focusIdx));
+  catList.setAttribute("aria-activedescendant", opts[focusIdx].id);
+  opts[focusIdx].scrollIntoView({ block: "nearest" });
+}
+function openCats() {
+  catList.hidden = false; catBtn.setAttribute("aria-expanded", "true");
+  focusOpt(curCat); catList.focus();
+}
+function closeCats(refocus) {
+  catList.hidden = true; catBtn.setAttribute("aria-expanded", "false");
+  if (refocus) catBtn.focus();
+}
+function pickCat(k) {
+  closeCats(true);
+  if (k !== curCat) showCat(k);
+}
+catBtn.addEventListener("click", () => catList.hidden ? openCats() : closeCats(false));
+catBtn.addEventListener("keydown", (e) => { if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); openCats(); } });
+catList.addEventListener("click", (e) => { const o = e.target.closest("[role=option]"); if (o) pickCat(+o.dataset.k); });
+catList.addEventListener("mousemove", (e) => { const o = e.target.closest("[role=option]"); if (o && +o.dataset.k !== focusIdx) focusOpt(+o.dataset.k); });
+catList.addEventListener("keydown", (e) => {
+  if (e.key === "ArrowDown") { e.preventDefault(); focusOpt(focusIdx + 1); }
+  else if (e.key === "ArrowUp") { e.preventDefault(); focusOpt(focusIdx - 1); }
+  else if (e.key === "Home") { e.preventDefault(); focusOpt(0); }
+  else if (e.key === "End") { e.preventDefault(); focusOpt(opts.length - 1); }
+  else if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pickCat(focusIdx); }
+  else if (e.key === "Escape" || e.key === "Tab") { closeCats(e.key === "Escape"); }
+});
+document.addEventListener("click", (e) => { if (!catList.hidden && !e.target.closest("#catpick")) closeCats(false); });
+
+showCat(0, false);
 
 function bump(id, d) {
   qty[id] = Math.max(0, (qty[id] || 0) + d);
   const row = carta.querySelector(`[data-id="${id}"]`);
-  row.querySelector(".add").hidden = qty[id] > 0;
-  row.querySelector(".step").hidden = qty[id] === 0;
-  row.querySelector("output").textContent = qty[id];
+  if (row) {
+    row.classList.toggle("in", qty[id] > 0);
+    row.querySelector(".add").hidden = qty[id] > 0;
+    row.querySelector(".step").hidden = qty[id] === 0;
+    row.querySelector("output").textContent = qty[id];
+    if (d > 0 && qty[id] === 1) row.querySelector('[data-d="1"]').focus();
+    if (qty[id] === 0) row.querySelector(".add").focus();
+  }
   render();
 }
 carta.addEventListener("click", (e) => {
-  const row = e.target.closest(".item"); if (!row) return;
+  const row = e.target.closest(".dish"); if (!row) return;
   if (e.target.closest(".add")) bump(row.dataset.id, 1);
   const s = e.target.closest("[data-d]"); if (s) bump(row.dataset.id, +s.dataset.d);
 });
@@ -141,7 +213,7 @@ if (window.gsap && !calm) {
   fl.to("#n420", { opacity: .35, duration: .05 }).to("#n420", { opacity: 1, duration: .05 })
     .to("#n420", { opacity: .5, duration: .04 }).to("#n420", { opacity: 1, duration: .08 });
   gsap.utils.toArray(".h2, .eyebrow, .lead").forEach(el => gsap.from(el, { y: 30, opacity: 0, duration: .8, ease: "power3.out", scrollTrigger: { trigger: el, start: "top 90%", once: true } }));
-  ScrollTrigger.batch(".item", { start: "top 92%", once: true, onEnter: (b) => gsap.from(b, { x: -30, opacity: 0, duration: .6, stagger: .08, ease: "power2.out" }) });
+  ScrollTrigger.batch("#carta .dish", { start: "top 92%", once: true, onEnter: (b) => gsap.from(b, { y: 40, opacity: 0, duration: .6, stagger: .08, ease: "power2.out", clearProps: "all" }) });
   gsap.from(".order", { y: 50, opacity: 0, duration: .9, ease: "power3.out", scrollTrigger: { trigger: ".order", start: "top 92%", once: true } });
   gsap.from(".gal figure", { y: 70, opacity: 0, duration: .9, stagger: .18, ease: "power3.out", scrollTrigger: { trigger: ".gal", start: "top 85%", once: true } });
   gsap.from(".card", { y: 50, opacity: 0, duration: .8, stagger: .15, ease: "power3.out", scrollTrigger: { trigger: ".cards", start: "top 88%", once: true } });

@@ -72,11 +72,23 @@
 
 <section class="menu" id="menu">
   <div class="wrap">
-    <div class="eyebrow">La carta</div>
-    <h2 class="h2">Elegí tu <em>antojo</em></h2>
-    <p class="lead">Tocá “Agregar” y mirá cómo se arma tu pedido a la derecha. Los precios son de ejemplo y se editan en un minuto.</p>
+    <div class="menu-head">
+      <div>
+        <div class="eyebrow">La carta</div>
+        <h2 class="h2">Elegí tu <em>antojo</em></h2>
+        <p class="lead">Tocá “Agregar” y mirá cómo se arma tu pedido.</p>
+      </div>
+      <div class="catpick" id="catpick">
+        <span class="catpick-label" id="catpick-label">Ver carta de</span>
+        <button class="catpick-btn" id="catpick-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="catpick-list" aria-labelledby="catpick-label catpick-btn">
+          <span id="catpick-cur">Hamburguesas</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg>
+        </button>
+        <ul class="catpick-list" id="catpick-list" role="listbox" aria-labelledby="catpick-label" tabindex="-1" hidden></ul>
+      </div>
+    </div>
     <div class="menu-grid">
-      <div id="carta"></div>
+      <div id="carta" aria-live="polite"></div>
 
       <aside class="order" id="pedido" aria-label="Tu pedido">
         <h3>Tu <span>pedido</span></h3>
