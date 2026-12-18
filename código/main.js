@@ -36,7 +36,16 @@ const MENU = [
     { id: "v-what-napo", n: "What Napo", d: "Mayo casera, triple medallón, cuádruple cheddar, queso blanco, morrones, tomates, papas fritas.", p: 18000, img: "img/menu/what-napo.webp" },
     { id: "v-blueburger", n: "Blueburger", d: "Mayo casera, lechuga, tomate, doble medallón, queso blanco, roquefort, nueces.", p: 16000, img: "img/menu/blueburguer.webp" }
   ]},
-  { cat: "Papas Fritas", items: [] },
+  { cat: "Papas Fritas", items: [
+    { id: "p-extra", n: "Papas Extra", d: "Bolsita extra de papas (bolsita individual).", p: 5000, img: "img/menu/papas-extra-bolsita.webp" },
+    { id: "p-porcion", n: "Porción Papas", d: "Porción grande de papas (caja). Incluye pote de aderezo a elección.", p: 9000, img: "img/menu/porcion-papas.webp" },
+    { id: "p-cheddar", n: "Papas c/Cheddar", d: "Queso cheddar, bacon y verdeo (caja).", p: 12000, img: "img/menu/papas-cheddar.webp" },
+    { id: "p-revueltas", n: "Papas Revueltas", d: "Huevos, bacon, verdeo, aderezo a elección (caja).", p: 12500, img: "img/menu/papas-revueltas.webp" },
+    { id: "p-tulian", n: "Papas Tulian", d: "Salsa de la casa, bacon, verdeo (caja).", p: 12000, img: "img/menu/papas-tulian.webp" },
+    { id: "p-salchipapas", n: "Salchipapas", d: "Cheddar, salchichas asadas, 2 huevos fritos, verdeo (caja).", p: 13000, img: "img/menu/salchipapas.webp" },
+    { id: "p-diablas", n: "Papas Diablas", d: "Salsa picante casera, bacon, verdeo (caja).", p: 12000, img: "img/menu/papas-diablas.webp" },
+    { id: "p-gramajo", n: "Papas Gramajo", d: "Papas, carne, huevo, salchichas asadas, mayo, provenzal (caja).", p: 14000, img: "img/menu/papas-gramajo.webp" }
+  ]},
   { cat: "Sandwiches", items: [] },
   { cat: "Lomitos", items: [] },
   { cat: "Rebozados y Picadas", items: [] },
@@ -65,7 +74,7 @@ function dishHTML(i) {
   const q = qty[i.id] || 0;
   return `
     <article class="dish${q ? " in" : ""}${i.star ? " star" : ""}" data-id="${i.id}">
-      ${i.img ? `<div class="dish-pic"><img src="${i.img}" alt="Hamburguesa ${i.n}" width="1000" height="667" loading="lazy" decoding="async">${i.star ? `<span class="dish-badge">La de la casa</span>` : ""}</div>` : ""}
+      ${i.img ? `<div class="dish-pic"><img src="${i.img}" alt="${/^Hamburguesas/.test(MENU[curCat].cat) ? "Hamburguesa " : ""}${i.n}" width="1000" height="667" loading="lazy" decoding="async">${i.star ? `<span class="dish-badge">La de la casa</span>` : ""}</div>` : ""}
       <div class="dish-body">
         <div class="dish-top"><h3>${i.n}</h3><div class="price">${money(i.p)}</div></div>
         <p>${i.d}</p>
