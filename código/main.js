@@ -75,7 +75,16 @@ const MENU = [
     { id: "r-picada-jonba", n: "Picada Jonba", d: "4 mini albóndigas + 4 nuggets de pollo + 4 patitas de pollo + 4 crocantes de pollo + papas fritas + 3 aderezos.", p: 20000, img: "img/menu/picada-jomba.webp" },
     { id: "r-picada-420", n: "Picada 420", d: "6 mini albóndigas + 6 nuggets de pollo + 6 patitas de pollo + 6 bocaditos de mozzarella + salchichas asadas + 1 mila picada de pollo o carne + papas fritas + 4 potes de aderezo.", p: 35000, img: "img/menu/picada-420.webp", star: true }
   ]},
-  { cat: "Extras", items: [] }
+  { cat: "Extras", items: [
+    { id: "e-medallon", n: "Medallón", d: "Incluye doble cheddar o queso blanco.", p: 4000, img: "img/menu/medallon-extra.webp" },
+    { id: "e-medallon-veggie", n: "Medallón Veggie", d: "Soja / lentejas / porotos negros. Incluye doble cheddar o queso blanco.", p: 3000, img: "img/menu/medallon-veggie-extra.webp" },
+    { id: "e-cheddar", n: "Cheddar", d: "Extra en el combo o en pote (especificar al pedir).", p: 2500, img: "img/menu/cheddar.webp" },
+    { id: "e-bacon-jamon", n: "Bacon/Jamón", d: "Extra en el combo o en pote (especificar al pedir).", p: 2500, img: "img/menu/bacon.webp" },
+    { id: "e-sin-culpa", n: "Combo Sin Culpa", d: "Pote de chips de bacon, pote de cheddar y un par de guantes de nitrilo negros (opción veggie).", p: 4000, img: "img/menu/combo-sin-culpa.webp" },
+    { id: "e-extra-papas", n: "Extra Papas", d: "Bolsita individual de papas.", p: 5000, img: "img/menu/papas-extra-bolsita.webp" },
+    { id: "e-toppings", n: "Toppings", d: "Berenjenas asadas, chips de remolacha, nueces, verduras grilladas.", p: 2500, img: "img/menu/topings.webp" },
+    { id: "e-aderezo", n: "Pote Aderezo", d: "Mayo, ketchup, salsa golf, salsa de la casa, salsa picante, barbacoa (especificar al pedir).", p: 1000 }
+  ]}
 ];
 const REVIEWS = [
   { t: "Reemplazá este texto por una reseña real copiada de Google Maps.", a: "Nombre del cliente" },
