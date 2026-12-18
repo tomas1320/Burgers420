@@ -141,7 +141,7 @@ section { padding-block: clamp(56px, 8vw, 96px); position: relative; }
 .cat { font-family: var(--cond); font-weight: 700; font-size: 22px; letter-spacing: .18em; text-transform: uppercase; color: var(--orange); display: flex; align-items: center; gap: 14px; margin: 34px 0 6px; }
 .cat:first-child { margin-top: 0; }
 .cat::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--violet), transparent); }
-.cat small { margin-left: auto; order: 2; font-size: 14px; letter-spacing: .14em; color: var(--muted); font-weight: 600; }
+.cat small { margin-left: auto; order: 2; white-space: nowrap; font-size: 14px; letter-spacing: .14em; color: var(--muted); font-weight: 600; }
 .cat::after { order: 1; }
 
 /* Encabezado de la carta con el selector de categorías en la esquina */

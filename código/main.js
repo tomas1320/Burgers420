@@ -26,7 +26,16 @@ const MENU = [
     { id: "h-compaalta", n: "Compaalta", d: "Alioli, tomate, lechuga, medallón, doble cheddar, guacamole.", p: 15500, img: "img/menu/compaalta.webp" },
     { id: "h-bbq-onion", n: "BBQ Onion", d: "Barbacoa, medallón, queso blanco, bacon, aros de cebolla.", p: 15500, img: "img/menu/bbq-onion.webp" }
   ]},
-  { cat: "Hamburguesas Vegetarianas", items: [] },
+  { cat: "Hamburguesas Vegetarianas", items: [
+    { id: "v-good-burger", n: "Good Burger", d: "Salsa de la casa, cebolla caramelizada, medallón, doble cheddar.", p: 12000, img: "img/menu/good-burger.webp" },
+    { id: "v-clasic-veggie", n: "Clasic Veggie", d: "Mayo, tomate, lechuga, medallón, doble cheddar, huevo frito, cebolla morada.", p: 13000, img: "img/menu/clasic-veggie.webp" },
+    { id: "v-crispy-mix", n: "Crispy Mix", d: "Ketchup, mostaza, doble medallón, cuádruple cheddar, chips de remolachas, cebolla morada.", p: 15000, img: "img/menu/crispy-mix.webp" },
+    { id: "v-boom-veggie", n: "Boom Veggie", d: "Salsa de la casa, doble medallón, doble cheddar, berenjenas asadas, queso blanco, cebolla crispy, barbacoa.", p: 15000, img: "img/menu/boom-veggie.webp" },
+    { id: "v-red-hot-veggie", n: "Red Hot Veggie", d: "Salsa picante, lechuga, doble medallón, cuádruple cheddar, smash de cebolla, chips de remolachas.", p: 15500, img: "img/menu/red-hot-veggie.webp" },
+    { id: "v-goddess", n: "Goddess", d: "Mayo, verduras grilladas, doble medallón, queso blanco, tomates confitados, huevo frito.", p: 16000, img: "img/menu/goddess.webp" },
+    { id: "v-what-napo", n: "What Napo", d: "Mayo casera, triple medallón, cuádruple cheddar, queso blanco, morrones, tomates, papas fritas.", p: 18000, img: "img/menu/what-napo.webp" },
+    { id: "v-blueburger", n: "Blueburger", d: "Mayo casera, lechuga, tomate, doble medallón, queso blanco, roquefort, nueces.", p: 16000, img: "img/menu/blueburguer.webp" }
+  ]},
   { cat: "Papas Fritas", items: [] },
   { cat: "Sandwiches", items: [] },
   { cat: "Lomitos", items: [] },
