@@ -55,7 +55,16 @@ const MENU = [
     { id: "s-milanesa", n: "Sandwich de Milanesa", d: "Mayo casera, tomate, lechuga, milanesa de carne, jamón, queso, huevo frito.", p: 18000, img: "img/menu/sandwich-milanesa.webp" },
     { id: "s-suprema", n: "Sandwich de Suprema", d: "Mayo casera, tomate, lechuga, milanesa de pollo, jamón, queso, huevo frito.", p: 17000, img: "img/menu/sandwich-suprema.webp" }
   ]},
-  { cat: "Lomitos", items: [] },
+  { cat: "Lomitos", items: [
+    { id: "l-clasico", n: "Lomo Clásico", d: "Mayo casera, tomate, lechuga, bife de lomo, jamón, queso, huevo.", p: 19500, img: "img/menu/lomo-clasico.webp" },
+    { id: "l-gringo", n: "Lomo Gringo", d: "Barbacoa, cebolla caramelizada, bife de lomo, cheddar, bacon, 2 huevos fritos.", p: 21000, img: "img/menu/lomo-gringo.webp" },
+    { id: "l-cordobes", n: "Lomo Cordobés", d: "Mayo casera, tomate, lechuga, bife de lomo, huevo, queso provoleta, salsa criolla.", p: 21000, img: "img/menu/lomo-cordobes.webp" },
+    { id: "l-roquet", n: "Lomo Roquet", d: "Mayo casera, tomate, lechuga, bife de lomo, queso blanco, queso roquefort, nueces, topping de verdeo.", p: 22000, img: "img/menu/lomo-roquet.webp" },
+    { id: "l-diablo", n: "Lomo Diablo", d: "Salsa picante, lechuga, tomate, bife de lomo, queso cheddar, cebolla caramelizada, jamón.", p: 21500, img: "img/menu/lomo-diablo.webp" },
+    { id: "l-420", n: "Lomo 420", d: "Salsa de la casa, pepinillos, bife de lomo, provoleta, bacon, carne desmechada, salsa criolla.", p: 24000, img: "img/menu/lomo-420.webp", star: true },
+    { id: "l-pollo", n: "Lomo de Pollo", d: "Mayo casera, tomate, lechuga, bife de pollo, jamón, queso, huevo.", p: 18000, img: "img/menu/lomo-de-pollo.webp" },
+    { id: "l-vegetariano", n: "Lomo Vegetariano", d: "Mayo casera, tomate, lechuga, medallones vegetarianos, huevo, queso, chips de remolachas o berenjenas asadas (especificar topping).", p: 17500, img: "img/menu/lomo-vegetariano.webp" }
+  ]},
   { cat: "Rebozados y Picadas", items: [] },
   { cat: "Crocantes de pollo", items: [] },
   { cat: "Extras", items: [] }
